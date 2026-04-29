@@ -1,7 +1,7 @@
 # Presentación Personal
 
 <p align="center">
-  <img src="dapinero.jpg" alt="Foto Personal" width="200"/>
+  <img src="dapinero.jpeg" alt="Foto Personal" width="200"/>
 </p>
 
 ## Datos Personales
